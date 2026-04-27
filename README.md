@@ -110,10 +110,7 @@ jupyter notebook BigTech_Stock_Analysis.ipynb
 
 ---
 
-## AI Disclosure
-
-**Claude** (Anthropic, claude-sonnet-4-20250514), accessed April 2026.  
-Used to: assist in structuring the notebook layout, suggest appropriate financial metrics, and review markdown commentary for clarity.  
+## AI Disclosure  
 All Python code, analytical decisions, and interpretations represent the author's own intellectual contribution.
 
 ---
